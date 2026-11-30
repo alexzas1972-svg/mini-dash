@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19T21:23:13+03:00",
+  "updatedAt": "2026-11-30T15:07:21+03:00",
   "rates": {
     "usdRub": 81.93,
     "btcUsd": 62905,
@@ -40,30 +40,30 @@
       "city": "Владивосток",
       "clockTimezone": "Asia/Vladivostok",
       "current": {
-        "temp": -8.0,
-        "feelsLike": -15.0,
-        "humidity": 55.0,
-        "wind": 5.0,
-        "condition": "Ясно"
+        "temp": 3.0,
+        "feelsLike": 1.0,
+        "humidity": 78.0,
+        "wind": 2.5,
+        "condition": "Облачно"
       },
       "daily": [
         {
-          "date": "2026-11-20",
-          "tMin": -9.0,
-          "tMax": -5.0,
-          "condition": "Облачно"
+          "date": "2026-11-30",
+          "tMin": 1.0,
+          "tMax": 5.0,
+          "condition": "Переменная облачность"
         },
         {
-          "date": "2026-11-21",
-          "tMin": -9.0,
-          "tMax": -4.0,
+          "date": "2026-12-01",
+          "tMin": -1.0,
+          "tMax": 3.0,
           "condition": "Солнечно"
         },
         {
-          "date": "2026-11-22",
-          "tMin": -9.0,
-          "tMax": -1.0,
-          "condition": "Солнечно"
+          "date": "2026-12-02",
+          "tMin": -3.0,
+          "tMax": -0.0,
+          "condition": "Умеренный снег"
         }
       ]
     }
