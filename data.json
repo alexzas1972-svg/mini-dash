@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:13:23+03:00",
+  "updatedAt": "2026-12-05T18:43:24+03:00",
   "rates": {
     "usdRub": 83.38,
     "btcUsd": 43285,
@@ -9,11 +9,11 @@
     {
       "city": "Сочи",
       "current": {
-        "temp": 4.0,
-        "feelsLike": 3.0,
-        "humidity": 58.0,
-        "wind": 1.7,
-        "condition": "Солнечно"
+        "temp": 1.0,
+        "feelsLike": -2.0,
+        "humidity": 76.0,
+        "wind": 1.1,
+        "condition": "Ясно"
       },
       "daily": [
         {
