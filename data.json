@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:07:23+03:00",
+  "updatedAt": "2026-12-05T18:13:23+03:00",
   "rates": {
     "usdRub": 83.38,
     "btcUsd": 43285,
@@ -71,7 +71,7 @@
   "balances": [
     {
       "name": "DeepSeek",
-      "balanceUsd": 5.5,
+      "balanceUsd": -0.0,
       "history": [
         {
           "date": "2026-11-02",
@@ -104,6 +104,10 @@
         {
           "date": "2026-11-19",
           "value": 5.5
+        },
+        {
+          "date": "2026-12-05",
+          "value": -0.0
         }
       ]
     },
